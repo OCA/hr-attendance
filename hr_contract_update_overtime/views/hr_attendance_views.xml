@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="hr_attendance_view_form_manual_correction" model="ir.ui.view">
+        <field name="name">hr.attendance.form.manual.correction</field>
+        <field name="model">hr.attendance</field>
+        <field name="inherit_id" ref="hr_attendance.hr_attendance_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='linked_overtime_ids']/list" position="inside">
+                <field name="manual_duration_is_corrected" column_invisible="1" />
+                <button
+                    name="action_reset_manual_duration"
+                    type="object"
+                    string="Use calculated hours"
+                    icon="fa-undo"
+                    groups="hr_attendance.group_hr_attendance_officer"
+                    invisible="not is_manager or (not manual_duration_is_corrected and manual_duration == duration)"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
