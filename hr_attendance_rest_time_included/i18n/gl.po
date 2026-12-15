@@ -6,342 +6,410 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model,name:hr_attendance_rest_time_included.model_hr_attendance
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__attendance_id
+#, fuzzy
 msgid "Attendance"
-msgstr ""
+msgstr "Asistencia"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model,name:hr_attendance_rest_time_included.model_hr_attendance_reason
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__attendance_reason_ids
+#, fuzzy
 msgid "Attendance Reason"
-msgstr ""
+msgstr "Motivo de asistencia"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_country_name
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_country_name
+#, fuzzy
 msgid "Based on IP Address"
-msgstr ""
+msgstr "Baseado no enderezo IP"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance__rest_time_count
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__rest_time_count
+#, fuzzy
 msgid "Break Count"
-msgstr ""
+msgstr "Contador de descansos"
 
 #. module: hr_attendance_rest_time_included
 #: model_terms:ir.ui.view,arch_db:hr_attendance_rest_time_included.hr_attendance_view_form
+#, fuzzy
 msgid "Breaks"
-msgstr ""
+msgstr "Descansos"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_browser
+#, fuzzy
 msgid "Browser"
-msgstr ""
+msgstr "Navegador"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__check_in
+#, fuzzy
 msgid "Check In"
-msgstr ""
+msgstr "Entrada"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__check_out
+#, fuzzy
 msgid "Check Out"
-msgstr ""
+msgstr "Saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_city
+#, fuzzy
 msgid "City"
-msgstr ""
+msgstr "Cidade"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_country_name
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__department_id
+#, fuzzy
 msgid "Department"
-msgstr ""
+msgstr "Departamento"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model,name:hr_attendance_rest_time_included.model_hr_employee
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__employee_id
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_attendance_rest_time_included
 #: model_terms:ir.ui.view,arch_db:hr_attendance_rest_time_included.hr_attendance_rest_time_view_form
+#, fuzzy
 msgid "Employee rest time"
-msgstr ""
+msgstr "Tempo de descanso do empregado"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model,name:hr_attendance_rest_time_included.model_hr_attendance_rest_time
+#, fuzzy
 msgid "Hr attendance break"
-msgstr ""
+msgstr "Descanso de asistencia"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_ip_address
+#, fuzzy
 msgid "IP Address"
-msgstr ""
+msgstr "Enderezo IP"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_latitude
+#, fuzzy
 msgid "Latitude"
-msgstr ""
+msgstr "Latitude"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__leave_hours
+#, fuzzy
 msgid "Leave Hours"
-msgstr ""
+msgstr "Horas de ausencia"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_longitude
+#, fuzzy
 msgid "Longitude"
-msgstr ""
+msgstr "Lonxitude"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__in_mode
+#, fuzzy
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__no_validated_overtime_hours
+#, fuzzy
 msgid "No Validated Overtime Hours"
-msgstr ""
+msgstr "Horas extraordinarias non validadas"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_browser
+#, fuzzy
 msgid "Out Browser"
-msgstr ""
+msgstr "Navegador de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_city
+#, fuzzy
 msgid "Out City"
-msgstr ""
+msgstr "Cidade de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_country_name
+#, fuzzy
 msgid "Out Country Name"
-msgstr ""
+msgstr "Nome do país de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_ip_address
+#, fuzzy
 msgid "Out Ip Address"
-msgstr ""
+msgstr "Enderezo IP de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_latitude
+#, fuzzy
 msgid "Out Latitude"
-msgstr ""
+msgstr "Latitude de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_longitude
+#, fuzzy
 msgid "Out Longitude"
-msgstr ""
+msgstr "Lonxitude de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__out_mode
+#, fuzzy
 msgid "Out Mode"
-msgstr ""
+msgstr "Modo de saída"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__overtime_status
+#, fuzzy
 msgid "Overtime Status"
-msgstr ""
+msgstr "Estado das horas extraordinarias"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__expected_hours
+#, fuzzy
 msgid "Regular Hours"
-msgstr ""
+msgstr "Horario habitual"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance__rest_hours
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__rest_hours
 #: model_terms:ir.ui.view,arch_db:hr_attendance_rest_time_included.view_attendance_rest_time_tree
+#, fuzzy
 msgid "Rest Hours"
-msgstr ""
+msgstr "Horas de descanso"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance__rest_time_ids
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__rest_time_ids
+#, fuzzy
 msgid "Rest Time"
-msgstr ""
+msgstr "Tempo de descanso"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_reason__rest_time_included
+#, fuzzy
 msgid "Rest Time Included"
-msgstr ""
+msgstr "Descansos incluídos"
 
 #. module: hr_attendance_rest_time_included
 #: model_terms:ir.ui.view,arch_db:hr_attendance_rest_time_included.hr_attendance_view_tree
+#, fuzzy
 msgid "Rest time"
-msgstr ""
+msgstr "Tempo de descanso"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__attendance_reason_ids
+#, fuzzy
 msgid ""
 "Specifies the reason for signing In/signing Out in case of less or extra "
 "hours."
-msgstr ""
+msgstr "Especifica a razón da entrada/saída inusual."
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__theoretical_hours
+#, fuzzy
 msgid "Theoretical Hours"
-msgstr ""
+msgstr "Horas teóricas"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__time_changed_manually
+#, fuzzy
 msgid ""
 "This attendance has been manually changed by user. If attendance is created "
 "from form view, a 60 seconds tolerance will be applied."
 msgstr ""
+"Esta asistencia foi modificada manualmente polo usuario. Se a asistencia se "
+"crea desde a vista de formulario, aplicarase unha tolerancia de 60 segundos."
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__time_changed_manually
+#, fuzzy
 msgid "Time changed"
-msgstr ""
+msgstr "Tempo editado"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__validated_overtime_hours
+#, fuzzy
 msgid "Validated Extra Hours"
-msgstr ""
+msgstr "Horas extra validadas"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,help:hr_attendance_rest_time_included.field_hr_attendance_rest_time__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__overtime_hours
+#, fuzzy
 msgid "Worked Extra Hours"
-msgstr ""
+msgstr "Horas extras traballadas"
 
 #. module: hr_attendance_rest_time_included
 #: model:ir.model.fields,field_description:hr_attendance_rest_time_included.field_hr_attendance_rest_time__worked_hours
+#, fuzzy
 msgid "Worked Hours"
-msgstr ""
+msgstr "Horas traballadas"
