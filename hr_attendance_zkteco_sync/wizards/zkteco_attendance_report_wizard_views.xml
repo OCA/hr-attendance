@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <!-- Daily Attendance Dashboard / Summary Line Views -->
+    <record id="view_zkteco_daily_attendance_line_list" model="ir.ui.view">
+        <field name="name">zkteco.daily.attendance.line.list</field>
+        <field name="model">zkteco.daily.attendance.line</field>
+        <field name="arch" type="xml">
+            <list
+                string="Daily Attendance"
+                create="0"
+                edit="0"
+                decoration-success="status == 'present'"
+                decoration-warning="status in ('late', 'early_leave')"
+                decoration-danger="status == 'absent'"
+            >
+                <field name="report_date" />
+                <field name="employee_id" widget="many2one_avatar_employee" />
+                <field name="department_id" />
+                <field name="job_id" />
+                <field name="first_check_in" />
+                <field name="last_check_out" />
+                <field name="worked_hours" widget="float_time" />
+                <field name="late_minutes" widget="float_time" />
+                <field name="early_leave_minutes" widget="float_time" />
+                <field
+                    name="status"
+                    widget="badge"
+                    decoration-success="status == 'present'"
+                    decoration-warning="status in ('late', 'early_leave')"
+                    decoration-danger="status == 'absent'"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_daily_attendance_line_kanban" model="ir.ui.view">
+        <field name="name">zkteco.daily.attendance.line.kanban</field>
+        <field name="model">zkteco.daily.attendance.line</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="status" create="0" group_create="0">
+                <field name="employee_id" />
+                <field name="job_id" />
+                <field name="status" />
+                <field name="first_check_in" />
+                <field name="last_check_out" />
+                <field name="worked_hours" />
+                <field name="late_minutes" />
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex align-items-center mb-1">
+                            <field
+                                name="employee_id"
+                                widget="many2one_avatar_employee"
+                                options="{'display_avatar_name': True}"
+                                class="fw-bold"
+                            />
+                        </div>
+                        <div class="text-muted small">
+                            <field name="job_id" />
+                        </div>
+                        <div class="mt-1 small" invisible="not first_check_in">
+                            <i class="fa fa-clock-o me-1" title="Check In/Out" />
+                            <field name="first_check_in" /> - <field
+                            name="last_check_out"
+                        />
+                        </div>
+                        <div
+                            class="mt-1 text-danger small"
+                            invisible="late_minutes == 0"
+                        >
+                            <span>Late by: </span>
+                            <field name="late_minutes" widget="float_time" />
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_zkteco_daily_attendance_line_search" model="ir.ui.view">
+        <field name="name">zkteco.daily.attendance.line.search</field>
+        <field name="model">zkteco.daily.attendance.line</field>
+        <field name="arch" type="xml">
+            <search string="Daily Attendance">
+                <field name="employee_id" />
+                <field name="department_id" />
+                <filter
+                    string="Present"
+                    name="filter_present"
+                    domain="[('status', '=', 'present')]"
+                />
+                <filter
+                    string="Late Arrivals"
+                    name="filter_late"
+                    domain="[('status', '=', 'late')]"
+                />
+                <filter
+                    string="Early Leavings"
+                    name="filter_early"
+                    domain="[('status', '=', 'early_leave')]"
+                />
+                <filter
+                    string="Absent"
+                    name="filter_absent"
+                    domain="[('status', '=', 'absent')]"
+                />
+                <group expand="1" string="Group By">
+                    <filter
+                        string="Status"
+                        name="group_by_status"
+                        context="{'group_by': 'status'}"
+                    />
+                    <filter
+                        string="Department"
+                        name="group_by_department"
+                        context="{'group_by': 'department_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_zkteco_attendance_dashboard_server" model="ir.actions.server">
+        <field name="name">Attendance Dashboard</field>
+        <field name="model_id" ref="model_zkteco_daily_attendance_line" />
+        <field name="state">code</field>
+        <field name="code">action = model.action_open_today_dashboard()</field>
+    </record>
+
+    <!-- Report Wizard Form View -->
+    <record id="view_zkteco_attendance_report_wizard_form" model="ir.ui.view">
+        <field name="name">zkteco.attendance.report.wizard.form</field>
+        <field name="model">zkteco.attendance.report.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Biometric Attendance Report">
+                <group>
+                    <group>
+                        <field name="report_category" invisible="1" />
+                        <field
+                            name="attendance_report_type"
+                            invisible="report_category != 'attendance'"
+                            required="report_category == 'attendance'"
+                        />
+                        <field
+                            name="date_from"
+                            invisible="report_category not in ('attendance', 'absence')"
+                            required="report_category in ('attendance', 'absence')"
+                        />
+                        <field
+                            name="date_to"
+                            invisible="report_category not in ('attendance', 'absence')"
+                            required="report_category in ('attendance', 'absence')"
+                        />
+                        <field
+                            name="report_date"
+                            invisible="report_category not in ('daily_summary', 'daily_attendance')"
+                            required="report_category in ('daily_summary', 'daily_attendance')"
+                        />
+                    </group>
+                    <group>
+                        <field name="company_id" groups="base.group_multi_company" />
+                        <field
+                            name="employee_ids"
+                            widget="many2many_tags"
+                            placeholder="All Employees"
+                        />
+                    </group>
+                </group>
+                <footer>
+                    <button
+                        name="action_view_daily_attendance"
+                        string="View Report"
+                        type="object"
+                        class="btn-primary"
+                        invisible="report_category not in ('daily_summary', 'daily_attendance')"
+                    />
+                    <button
+                        name="action_export_excel"
+                        string="Print Excel"
+                        type="object"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Actions for the 4 Report Menus -->
+    <record id="action_zkteco_attendance_report_wizard" model="ir.actions.act_window">
+        <field name="name">Attendance Report</field>
+        <field name="res_model">zkteco.attendance.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_report_category': 'attendance'}</field>
+    </record>
+
+    <record
+        id="action_zkteco_daily_summary_report_wizard"
+        model="ir.actions.act_window"
+    >
+        <field name="name">Daily Summary Report</field>
+        <field name="res_model">zkteco.attendance.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_report_category': 'daily_summary'}</field>
+    </record>
+
+    <record id="action_zkteco_absence_report_wizard" model="ir.actions.act_window">
+        <field name="name">Absence Report</field>
+        <field name="res_model">zkteco.attendance.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_report_category': 'absence'}</field>
+    </record>
+
+    <record
+        id="action_zkteco_daily_attendance_report_wizard"
+        model="ir.actions.act_window"
+    >
+        <field name="name">Daily Attendance Report</field>
+        <field name="res_model">zkteco.attendance.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_report_category': 'daily_attendance'}</field>
+    </record>
+</odoo>

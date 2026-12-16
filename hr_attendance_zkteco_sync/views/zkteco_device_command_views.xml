@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_device_command_list" model="ir.ui.view">
+        <field name="name">zkteco.device.command.list</field>
+        <field name="model">zkteco.device.command</field>
+        <field name="arch" type="xml">
+            <list
+                string="Device Commands"
+                decoration-info="state in ('pending', 'sent')"
+                decoration-success="state == 'success'"
+                decoration-danger="state == 'failed'"
+            >
+                <field name="id" />
+                <field name="name" />
+                <field name="pin" />
+                <field name="device_id" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-info="state in ('pending', 'sent')"
+                    decoration-success="state == 'success'"
+                    decoration-danger="state == 'failed'"
+                />
+                <field name="return_code" />
+                <field name="sent_date" />
+                <field name="executed_date" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_device_command_form" model="ir.ui.view">
+        <field name="name">zkteco.device.command.form</field>
+        <field name="model">zkteco.device.command</field>
+        <field name="arch" type="xml">
+            <form string="Device Command">
+                <header>
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="pending,sent,success,failed"
+                    />
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name" />
+                            <field name="device_id" />
+                            <field name="device_user_id" />
+                            <field name="pin" />
+                        </group>
+                        <group>
+                            <field name="return_code" />
+                            <field name="sent_date" />
+                            <field name="executed_date" />
+                        </group>
+                    </group>
+                    <group>
+                        <field name="command_payload" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

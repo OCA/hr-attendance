@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="res_config_settings_view_form_inherit_zkteco" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.zkteco</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="hr_attendance.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='hr_attendance']" position="inside">
+                <block
+                    title="ZKTeco Biometric Synchronization"
+                    name="biometric_attendance_settings"
+                >
+                    <setting
+                        string="First-In / Last-Out Daily Calculation"
+                        company_dependent="1"
+                        help="Consolidate daily punches into a single attendance entry per employee using the earliest punch as Check-In and the latest punch as Check-Out."
+                    >
+                        <field name="biometric_minimal_attendance" />
+                    </setting>
+                    <setting
+                        string="Real-Time Attendance Generation"
+                        company_dependent="1"
+                        help="Automatically convert incoming biometric punch logs into HR Attendance records upon reception."
+                    >
+                        <field name="biometric_auto_sync_attendance" />
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

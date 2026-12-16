@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_attendance_log_list" model="ir.ui.view">
+        <field name="name">zkteco.attendance.log.list</field>
+        <field name="model">zkteco.attendance.log</field>
+        <field name="arch" type="xml">
+            <list string="Biometric Attendance Log">
+                <field name="employee_id" />
+                <field name="biometric_user_id" optional="hide" />
+                <field name="punching_time" />
+                <field name="punch_type" string="Status" />
+                <field name="device_id" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="processed" optional="show" />
+                <field name="attendance_id" optional="hide" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_attendance_log_form" model="ir.ui.view">
+        <field name="name">zkteco.attendance.log.form</field>
+        <field name="model">zkteco.attendance.log</field>
+        <field name="arch" type="xml">
+            <form string="Biometric Attendance Log">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="employee_id" />
+                            <field name="device_user_id" />
+                            <field name="biometric_user_id" />
+                            <field name="punching_time" />
+                            <field name="punch_type" />
+                        </group>
+                        <group>
+                            <field name="device_id" />
+                            <field name="status_code" />
+                            <field name="verify_type" />
+                            <field name="processed" />
+                            <field name="attendance_id" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_zkteco_attendance_log_search" model="ir.ui.view">
+        <field name="name">zkteco.attendance.log.search</field>
+        <field name="model">zkteco.attendance.log</field>
+        <field name="arch" type="xml">
+            <search string="Biometric Attendance Log">
+                <field name="employee_id" />
+                <field name="biometric_user_id" />
+                <field name="device_id" />
+                <filter
+                    string="Check In"
+                    name="filter_in"
+                    domain="[('punch_type', '=', 'in')]"
+                />
+                <filter
+                    string="Check Out"
+                    name="filter_out"
+                    domain="[('punch_type', '=', 'out')]"
+                />
+                <separator />
+                <filter
+                    string="Unprocessed"
+                    name="filter_unprocessed"
+                    domain="[('processed', '=', False)]"
+                />
+                <filter
+                    string="Processed"
+                    name="filter_processed"
+                    domain="[('processed', '=', True)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        string="Employee"
+                        name="group_by_employee"
+                        context="{'group_by': 'employee_id'}"
+                    />
+                    <filter
+                        string="Device"
+                        name="group_by_device"
+                        context="{'group_by': 'device_id'}"
+                    />
+                    <filter
+                        string="Status"
+                        name="group_by_punch_type"
+                        context="{'group_by': 'punch_type'}"
+                    />
+                    <filter
+                        string="Punching Date"
+                        name="group_by_punching_time"
+                        context="{'group_by': 'punching_time:day'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_zkteco_attendance_log" model="ir.actions.act_window">
+        <field name="name">Biometric Attendance Log</field>
+        <field name="res_model">zkteco.attendance.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

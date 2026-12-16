@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_sync_user_device_wizard_form" model="ir.ui.view">
+        <field name="name">zkteco.sync.user.device.wizard.form</field>
+        <field name="model">zkteco.sync.user.device.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Sync with Other Device">
+                <group>
+                    <field name="device_user_id" invisible="1" />
+                    <field name="source_device_id" invisible="1" />
+                    <field name="target_device_id" />
+                    <field name="biometric_user_id" />
+                </group>
+                <footer>
+                    <button
+                        name="action_sync_user"
+                        string="Sync"
+                        type="object"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

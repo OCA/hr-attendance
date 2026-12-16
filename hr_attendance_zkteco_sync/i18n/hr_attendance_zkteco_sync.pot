@@ -1,0 +1,1989 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_attendance_zkteco_sync
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-27 00:45+0000\n"
+"PO-Revision-Date: 2026-10-27 00:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_calculate_attendance_wizard.py:47
+#, python-format
+msgid "%s biometric punch log(s) processed into HR Attendances."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:566
+#, python-format
+msgid "%(count)s employee profile(s) synchronized with '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:826
+#, python-format
+msgid "%(count)s new punch log(s) fetched from '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:485
+#, python-format
+msgid "%(count)s terminal user(s) synchronized from '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:618
+#, python-format
+msgid "%(count)s user update command(s) queued for terminal '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:129
+#, python-format
+msgid "'From Date' cannot be later than 'To Date'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:379
+#, python-format
+msgid "A REBOOT command has been queued for terminal '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:963
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__command_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+#, python-format
+msgid "ADMS Command Queue"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "ADMS Commands"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "ADMS Push Parameters"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "ADMS Queue"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:323
+#, python-format
+msgid "ADMS terminal '%(name)s' (SN: %(sn)s) is online. Last heartbeat: %(last)s."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:482
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_absence_report_wizard
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__report_category__absence
+#, python-format
+msgid "Absence Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:428
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:478
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_daily_attendance_line__status__absent
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+#, python-format
+msgid "Absent"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__14
+msgid "Administrator"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_report_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_calculate_attendance_wizard_form
+msgid "All Employees"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_hr_employee_biometric_line_employee_device_uniq
+msgid "An employee can only have one Biometric User ID per Biometric Device!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Archived"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Are you sure you want to remotely reboot this ZKTeco terminal?"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_attendance_report
+msgid "Attendance & Punch Export"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_calculate_attendance_wizard.py:46
+#, python-format
+msgid "Attendance Calculated"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.server,name:hr_attendance_zkteco_sync.action_zkteco_attendance_dashboard_server
+msgid "Attendance Dashboard"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__attendance_report_type__attendance_log
+msgid "Attendance Log Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:784
+#, python-format
+msgid "Attendance Query Queued"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:409
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_attendance_report_wizard
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__attendance_report_type__attendance
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__report_category__attendance
+#, python-format
+msgid "Attendance Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Attendance Rules & Synchronization"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_status_code__status_type
+msgid "Attendance State"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device__usage_type__both
+msgid "Auto / Alternating (In & Out)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_res_config_settings__biometric_auto_sync_attendance
+msgid "Auto Process Biometric Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_res_company__biometric_auto_sync_attendance
+msgid "Auto Process Biometric Logs into Attendances"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.res_config_settings_view_form_inherit_zkteco
+msgid "Automatically convert incoming biometric punch logs into HR Attendance records upon reception."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_res_company__biometric_auto_sync_attendance
+msgid "Automatically process raw biometric punch logs into HR Attendance records when downloaded or pushed via ADMS."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:329
+#, python-format
+msgid "Awaiting ADMS Heartbeat"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/hr_employee.py:71
+#, python-format
+msgid "Biometric Action"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_employee_biometric_line__device_id
+msgid "Biometric Attendance Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_attendance_log
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_attendance_log
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Biometric Attendance Log"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.rule,name:hr_attendance_zkteco_sync.rule_zkteco_attendance_log_multi_company
+msgid "Biometric Attendance Log Multi-Company Rule"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:378
+#, python-format
+msgid "Biometric Attendance Log Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_report_wizard_form
+msgid "Biometric Attendance Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_attendance_report_wizard
+msgid "Biometric Attendance Reports Wizard"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.cron,name:hr_attendance_zkteco_sync.ir_cron_zkteco_sync_attendances
+msgid "Biometric Attendance: Download & Calculate Attendances"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:395
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_attendance__biometric_device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_status_code__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_sync_user_device_wizard__target_device_id
+#, python-format
+msgid "Biometric Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_device_command
+msgid "Biometric Device ADMS Command"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.rule,name:hr_attendance_zkteco_sync.rule_zkteco_device_multi_company
+msgid "Biometric Device Multi-Company Rule"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_device_status_code
+msgid "Biometric Device Status Code Mapping"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_device_user
+msgid "Biometric Device User"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.rule,name:hr_attendance_zkteco_sync.rule_zkteco_device_user_multi_company
+msgid "Biometric Device User Multi-Company Rule"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_employee__biometric_device_line_ids
+msgid "Biometric Devices"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_face_template
+msgid "Biometric Face Template"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_fingerprint_template
+msgid "Biometric Fingerprint Template"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:200
+#, python-format
+msgid "Biometric Operation Completed"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_reports_root
+msgid "Biometric Reports"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_sync_root
+msgid "Biometric Sync"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:361
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_employee_biometric_line__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_enroll_fingerprint_wizard__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__biometric_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__biometric_user_id
+#, python-format
+msgid "Biometric User ID"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_zkteco_device_user_device_biometric_user_uniq
+msgid "Biometric User ID must be unique per device!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device_command__pin
+msgid "Biometric User ID targeted by this command."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:150
+#, python-format
+msgid ""
+"Biometric operation failed on '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_attendance_log__verify_type
+msgid "Biometric verification method code (e.g., 1=Fingerprint, 4=Card, 15=Face)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:125
+#, python-format
+msgid "Both 'From Date' and 'To Date' are required."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:254
+#, python-format
+msgid "Break In"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:253
+#, python-format
+msgid "Break Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_calculate_attendance_wizard_form
+msgid "Calculate"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_calculate_attendance_wizard
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_calculate_attendance_wizard_form
+msgid "Calculate Attendance"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_calculate_attendance_wizard
+msgid "Calculate Attendance from Biometric Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_report_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_calculate_attendance_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_employee_action_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_enroll_fingerprint_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_sync_user_device_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__card_number
+msgid "Card Number"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_log__punch_type__in
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Check In"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:391
+#, python-format
+msgid "Check In (UTC)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_kanban
+msgid "Check In/Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_log__punch_type__out
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Check Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:392
+#, python-format
+msgid "Check Out (UTC)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:251
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_status_code__status_type__in
+#, python-format
+msgid "Check-In"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device__usage_type__in
+msgid "Check-In Only"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:252
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_status_code__status_type__out
+#, python-format
+msgid "Check-Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device__usage_type__out
+msgid "Check-Out Only"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__device_password
+msgid "Comm Key"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:429
+#, python-format
+msgid "Command 'DATA QUERY USERINFO' queued for terminal '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__name
+msgid "Command Name"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__command_payload
+msgid "Command Payload"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:365
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__company_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__company_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__company_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__company_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__company_id
+#, python-format
+msgid "Company"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_enroll_fingerprint_wizard_form
+msgid "Confirm"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.actions.act_window,help:hr_attendance_zkteco_sync.action_zkteco_device_config
+msgid "Connect via direct TCP/IP socket or configure the Cloud ADMS push protocol."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:352
+#, python-format
+msgid "Connected to ZKTeco terminal '%(name)s' (%(ip)s:%(port)s)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Connection & Hardware"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__state
+msgid "Connection Status"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:351
+#, python-format
+msgid "Connection Verified"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.res_config_settings_view_form_inherit_zkteco
+msgid "Consolidate daily punches into a single attendance entry per employee using the earliest punch as Check-In and the latest punch as Check-Out."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:359
+#, python-format
+msgid ""
+"Could not reach terminal '%(name)s' (%(ip)s:%(port)s):\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+msgid "Daily Attendance"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:286
+#, python-format
+msgid "Daily Attendance (%s)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:451
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_daily_attendance_report_wizard
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__report_category__daily_attendance
+#, python-format
+msgid "Daily Attendance Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_daily_attendance_line
+msgid "Daily Biometric Attendance Summary Line"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_daily_summary_report
+msgid "Daily Consolidated Summary"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_daily_attendance_report
+msgid "Daily Presence Analysis"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_attendance_dashboard
+msgid "Daily Presence Board"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:449
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_daily_summary_report_wizard
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_attendance_report_wizard__report_category__daily_summary
+#, python-format
+msgid "Daily Summary Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:414
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:457
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__report_date
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__report_date
+#, python-format
+msgid "Date"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__usage_type
+msgid ""
+"Defines how raw punches from this terminal are interpreted:\n"
+"- Auto / Alternating: Alternates Check-In and Check-Out (or uses Punch Code Mapping).\n"
+"- Check-In Only: Every punch is recorded as a Check-In.\n"
+"- Check-Out Only: Every punch is recorded as a Check-Out."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:390
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:416
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:459
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__department_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+#, python-format
+msgid "Department"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_status_code__description
+msgid "Description"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:364
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_enroll_fingerprint_wizard__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__device_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__device_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+#, python-format
+msgid "Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_command_form
+msgid "Device Command"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_command_list
+msgid "Device Commands"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__device_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__device_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_enroll_fingerprint_wizard__device_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__device_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__device_user_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_sync_user_device_wizard__device_user_id
+msgid "Device User"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__name
+msgid "Device User Name"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_zkteco_attendance_log_device_pin_time_uniq
+msgid "Duplicate biometric punch log for the same device, user, and timestamp!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_zkteco_device_status_code_device_status_code_uniq
+msgid "Each Status Code must be unique per Biometric Device!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:421
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__early_leave_minutes
+#, python-format
+msgid "Early Leave (Hours)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:427
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_daily_attendance_line__status__early_leave
+#, python-format
+msgid "Early Leaving"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+msgid "Early Leavings"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:360
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:389
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:415
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:458
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_employee_biometric_line__employee_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__employee_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__employee_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__employee_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__employee_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__employee_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+#, python-format
+msgid "Employee"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_absence_report
+msgid "Employee Absence Analysis"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_employee_action_wizard_form
+msgid "Employee Biometric Action"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_hr_employee_biometric_line
+msgid "Employee Biometric Device Mapping"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_employee_action_wizard
+msgid "Employee Biometric Device Operation Wizard"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:193
+#, python-format
+msgid "Employee details updated on '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:192
+#, python-format
+msgid "Employee enrollment triggered on '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:194
+#, python-format
+msgid "Employee removed from '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:572
+#, python-format
+msgid ""
+"Employee synchronization failed on '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__employee_ids
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__employee_ids
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__employee_ids
+msgid "Employees"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:617
+#, python-format
+msgid "Employees Queued for ADMS Push"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:565
+#, python-format
+msgid "Employees Synchronized"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device_user.py:138
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_enroll_fingerprint_wizard_form
+#, python-format
+msgid "Enroll Finger Print"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_enroll_fingerprint_wizard
+msgid "Enroll Fingerprint on Biometric Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__device_user_count
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Enrolled Users"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__2
+msgid "Enroller"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_enroll_fingerprint_wizard.py:76
+#, python-format
+msgid "Enrollment command (#%(cmd_id)s) created for PIN %(pin)s (FID %(fid)s) on '%(device)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device_user.py:169
+#, python-format
+msgid "Enrollment command (#%(cmd_id)s) created for user '%(user)s' (PIN %(pin)s) on '%(device)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_command__state__success
+msgid "Executed"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__executed_date
+msgid "Executed At"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:394
+#, python-format
+msgid "Extra Hours"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__fid
+msgid "FID"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device_user.py:168
+#, python-format
+msgid "Face Enrollment Requested"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__face_index
+msgid "Face ID"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_face_template_form
+msgid "Face Template"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__face_template_count
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__face_template_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_face_template_list
+msgid "Face Templates"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:941
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__face_template_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+#, python-format
+msgid "Facial Templates"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_command__state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:832
+#, python-format
+msgid ""
+"Failed to fetch punch logs from '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:491
+#, python-format
+msgid ""
+"Failed to pull users from '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_employee_action_wizard.py:174
+#, python-format
+msgid ""
+"Failed to remove employee from '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_enroll_fingerprint_wizard.py:112
+#, python-format
+msgid ""
+"Failed to start fingerprint enrollment on '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_sync_user_device_wizard.py:147
+#, python-format
+msgid ""
+"Failed to transfer user to device '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Fetch Punch Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__file_name
+msgid "File Name"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__finger
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_enroll_fingerprint_wizard__finger
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__finger
+msgid "Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__fid
+msgid "Finger Index (0-9 according to ZKTeco standard)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__fingerprint_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_fingerprint_template_list
+msgid "Finger Prints"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_enroll_fingerprint_wizard.py:75
+#, python-format
+msgid "Fingerprint Enrollment Queued"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_enroll_fingerprint_wizard.py:100
+#, python-format
+msgid "Fingerprint Enrollment Triggered"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_fingerprint_template_form
+msgid "Fingerprint Template"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:930
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__fingerprint_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+#, python-format
+msgid "Fingerprint Templates"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__fingerprint_count
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Fingerprints"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__first_check_in
+msgid "First Check-In"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:417
+#, python-format
+msgid "First Check-In (UTC)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.res_config_settings_view_form_inherit_zkteco
+msgid "First-In / Last-Out Daily Calculation"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_hr_attendance__is_biometric
+msgid "From Biometric Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__date_from
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__date_from
+msgid "From Date"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+msgid "Group By"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__attendance_id
+msgid "HR Attendance"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__hand
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_enroll_fingerprint_wizard__hand
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__hand
+msgid "Hand"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_delay
+msgid "Heartbeat Delay (s)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__ip_address
+msgid "Host / IP Address"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:237
+#, python-format
+msgid "Host / IP Address and Port are required for direct TCP/UDP mode."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__ip_address
+msgid "IP address or hostname of the ZKTeco terminal for direct TCP/UDP connection."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__finger__index
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__finger__index
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__finger__index
+msgid "Index Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_attendance_log__processed
+msgid "Indicates whether this raw punch log has been processed into HR Attendance."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__uid
+msgid "Internal UID"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:460
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__job_id
+#, python-format
+msgid "Job Position"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__last_check_out
+msgid "Last Check-Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:418
+#, python-format
+msgid "Last Check-Out (UTC)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__last_connection
+msgid "Last Heartbeat / Sync"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:420
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__late_minutes
+#, python-format
+msgid "Late (Hours)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:426
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_daily_attendance_line__status__late
+#, python-format
+msgid "Late Arrival"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+msgid "Late Arrivals"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_kanban
+msgid "Late by:"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__employee_ids
+msgid "Leave empty to calculate attendance for all employees."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__employee_ids
+msgid "Leave empty to include all active employees."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__hand__left
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__hand__left
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__hand__left
+msgid "Left"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+msgid "Linked to Employee"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__finger__little
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__finger__little
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__finger__little
+msgid "Little Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__tz
+msgid "Local timezone configured on the biometric hardware clock."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__6
+msgid "Manager"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__is_status_code_based
+msgid "Map by Terminal Punch Code"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__finger__middle
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__finger__middle
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__finger__middle
+msgid "Middle Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_res_company__biometric_minimal_attendance
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_res_config_settings__biometric_minimal_attendance
+msgid "Minimal Attendance"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__minimal_attendance
+msgid "Minimal Attendance Mode"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_trans_interval
+msgid "Minutes between periodic data synchronization checks."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__port
+msgid "Network port used by the terminal (4370 by default)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__device_password
+msgid "Numeric communication password configured in the terminal network settings."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device_status_code__status_code
+msgid "Numeric or alphanumeric status code sent by the biometric machine (e.g. 0, 1, 2, 3, 4, 5)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device__state__not_connected
+msgid "Offline"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device__state__connected
+msgid "Online"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__action_type
+msgid "Operation"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_employee_action_wizard__biometric_user_id
+msgid "Optional custom Biometric PIN (when operating on a single employee)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__end_time
+msgid "Optional end timestamp when querying or filtering punch logs."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__start_time
+msgid "Optional start timestamp when querying or filtering punch logs."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:255
+#, python-format
+msgid "Overtime In"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:256
+#, python-format
+msgid "Overtime Out"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__pin
+msgid "PIN"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__password
+msgid "Password"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_command__state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_enroll_fingerprint_wizard.py:101
+#, python-format
+msgid "Please place finger on biometric device '%s' to complete enrollment."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:133
+#, python-format
+msgid "Please select a Date."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:425
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_daily_attendance_line__status__present
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+#, python-format
+msgid "Present"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_report_wizard_form
+msgid "Print Excel"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__privilege
+msgid "Privilege"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_calculate_attendance
+msgid "Process Pending Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__processed
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Processed"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Pull Terminal Users"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__status_code_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Punch Code Mapping"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__usage_type
+msgid "Punch Direction Mode"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:952
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__log_ids
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+#, python-format
+msgid "Punch Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__log_count
+msgid "Punch Logs Count"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:825
+#, python-format
+msgid "Punch Logs Imported"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Punching Date"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__punching_time
+msgid "Punching Time"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:362
+#, python-format
+msgid "Punching Time (UTC)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Push Odoo Employees"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_realtime
+msgid "Push attendance events immediately when an employee punches."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Queue Employees (ADMS)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:785
+#, python-format
+msgid "Queued ATTLOG query (%(start)s to %(end)s) for ADMS terminal '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__command_count
+msgid "Queued Commands"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:330
+#, python-format
+msgid "Queued INFO check for terminal '%(name)s' (SN: %(sn)s). Verify that Cloud Server settings on the terminal point to this Odoo URL."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device_user__card_number
+msgid "RFID Card Number associated with this user on the biometric terminal."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device_command__command_payload
+msgid "Raw ADMS command line sent to the terminal via /iclock/getrequest."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_attendance_log_list
+msgid "Raw Punch Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_attendance_log__status_code
+msgid "Raw punch state code received from the biometric terminal."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.res_config_settings_view_form_inherit_zkteco
+msgid "Real-Time Attendance Generation"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_realtime
+msgid "Real-Time Push"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:378
+#, python-format
+msgid "Reboot Queued"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Reboot Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:391
+#, python-format
+msgid "Reboot signal sent to '%s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__is_adms
+msgid "Receive attendance logs and send commands over HTTP (/iclock/cdata)."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Recent Punch Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.actions.act_window,help:hr_attendance_zkteco_sync.action_zkteco_device_config
+msgid "Register a ZKTeco or eSSL Biometric Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__0
+msgid "Regular User"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "Remote Face Enrollment"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "Remote Fingerprint Enrollment"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_employee_action_wizard_form
+msgid "Remove"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/hr_employee.py:68
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__action_type__remove
+#, python-format
+msgid "Remove from Biometric"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "Replicate to Another Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__report_category
+msgid "Report Category"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__file_data
+msgid "Report File"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__attendance_report_type
+msgid "Report Type"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_error_delay
+msgid "Retry Delay on Error (s)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__return_code
+msgid "Return Code"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__hand__right
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__hand__right
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__hand__right
+msgid "Right"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__finger__ring
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__finger__ring
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__finger__ring
+msgid "Ring Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_employee_action_wizard_form
+msgid "Scan"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/hr_employee.py:66
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__action_type__scan
+#, python-format
+msgid "Scan with Biometric"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_trans_times
+msgid "Scheduled Sync Times"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_delay
+msgid "Seconds between normal polling requests from the terminal."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_error_delay
+msgid "Seconds to wait before retrying after a transmission error."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_trans_times
+msgid "Semicolon-separated HH:MM schedule for batch synchronization."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_command__state__sent
+msgid "Sent"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__sent_date
+msgid "Sent At"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__serial_number
+msgid "Serial Number"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:233
+#, python-format
+msgid "Serial Number is required when ADMS Push Protocol is enabled."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__size
+msgid "Size"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_sync_user_device_wizard__source_device_id
+msgid "Source Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:363
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:422
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:461
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__punch_type
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__status
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_command__state
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_daily_attendance_line_search
+#, python-format
+msgid "Status"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__status_code
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_status_code__status_code
+msgid "Status Code"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_sync_user_device_wizard_form
+msgid "Sync"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_sync_user_device_wizard
+msgid "Sync Biometric User with Another Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__start_time
+msgid "Sync From"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__end_time
+msgid "Sync To"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device_user.py:178
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_sync_user_device_wizard_form
+#, python-format
+msgid "Sync with Other Device"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__port
+msgid "TCP/UDP Port"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__template_data
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__template_data
+msgid "Template Data"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+msgid "Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "Terminal Credentials"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__name
+msgid "Terminal Name"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:322
+#, python-format
+msgid "Terminal Online"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:390
+#, python-format
+msgid "Terminal Rebooting"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__tz
+msgid "Terminal Timezone"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "Terminal User"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:919
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_device_user
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__device_user_ids
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_device_users
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+#, python-format
+msgid "Terminal Users"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:269
+#, python-format
+msgid "The Python library 'pyzk' is required for direct TCP/IP connections. Install it with 'pip install pyzk' or switch the terminal to ADMS mode."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_zkteco_device_serial_number_uniq
+msgid "The Serial Number of the ZKTeco terminal must be unique!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.constraint,message:hr_attendance_zkteco_sync.constraint_hr_employee_biometric_line_device_biometric_user_id_uniq
+msgid "This Biometric User ID is already assigned on the selected Biometric Device!"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__finger__thumb
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_enroll_fingerprint_wizard__finger__thumb
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_fingerprint_template__finger__thumb
+msgid "Thumb Finger"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_report_wizard__date_to
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_calculate_attendance_wizard__date_to
+msgid "To Date"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_trans_interval
+msgid "Transmission Interval (min)"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:396
+#, python-format
+msgid ""
+"Unable to reboot terminal '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__serial_number
+msgid "Unique hardware serial number used by the ADMS push protocol."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_search
+msgid "Unlinked"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_log_search
+msgid "Unprocessed"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_employee_action_wizard_form
+msgid "Update"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/hr_employee.py:67
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_employee_action_wizard__action_type__update
+#, python-format
+msgid "Update with Biometric"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__is_adms
+msgid "Use ADMS Push Protocol"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__is_password_set
+msgid "Use Comm Key"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__is_status_code_based
+msgid "Use the Punch Code Mapping table to classify Check-In and Check-Out events."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_sync_user_device_wizard.py:163
+#, python-format
+msgid "User '%(user)s' (PIN %(pin)s) has been synchronized to device '%(device)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device_user.py:193
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__command_ids
+#, python-format
+msgid "User Commands"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device_user__command_count
+msgid "User Commands Count"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_sync_user_device_wizard__biometric_user_id
+msgid "User ID"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_user_form
+msgid "User Mapping"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:428
+#, python-format
+msgid "User Query Queued"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_sync_user_device_wizard.py:162
+#, python-format
+msgid "User Synchronized"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:484
+#, python-format
+msgid "Users Imported"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_face_template__valid
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_fingerprint_template__valid
+msgid "Valid"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_attendance_log__verify_type
+msgid "Verification Mode"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Verify Connection"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_attendance_report_wizard_form
+msgid "View Report"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_res_company__biometric_minimal_attendance
+msgid "When enabled, calculates a single attendance entry per employee per day using the first punch as Check-In and the last punch as Check-Out."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:393
+#: code:addons/hr_attendance_zkteco_sync/wizards/zkteco_attendance_report_wizard.py:419
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_daily_attendance_line__worked_hours
+#, python-format
+msgid "Worked Hours"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.res_config_settings_view_form_inherit_zkteco
+msgid "ZKTeco Biometric Synchronization"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model,name:hr_attendance_zkteco_sync.model_zkteco_device
+msgid "ZKTeco Biometric Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "ZKTeco Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.act_window,name:hr_attendance_zkteco_sync.action_zkteco_device_config
+#: model:ir.ui.menu,name:hr_attendance_zkteco_sync.menu_zkteco_device_config
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_employee_form_inherit_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_list
+msgid "ZKTeco Terminals"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.server,name:hr_attendance_zkteco_sync.action_server_employee_remove_biometric
+msgid "ZKTeco: Delete from Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.server,name:hr_attendance_zkteco_sync.action_server_employee_scan_biometric
+msgid "ZKTeco: Enroll Fingerprint"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.actions.server,name:hr_attendance_zkteco_sync.action_server_employee_update_biometric
+msgid "ZKTeco: Push Employee to Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "e.g. Main Entrance Terminal"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__clear_logs_after_sync
+msgid "Clear Terminal Logs After Sync"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__clear_logs_after_sync
+msgid ""
+"If enabled, attendance logs are cleared from the ZKTeco terminal memory "
+"after a full TCP/IP download. Disabled by default so the terminal preserves "
+"all historical records and Odoo only imports new punches."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_attlog_stamp
+msgid "Last ADMS ATTLOG Stamp"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_attlog_stamp
+msgid ""
+"Watermark stamp reported by the ADMS terminal so only new attendance logs "
+"are pushed."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,field_description:hr_attendance_zkteco_sync.field_zkteco_device__adms_operlog_stamp
+msgid "Last ADMS OPERLOG Stamp"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields,help:hr_attendance_zkteco_sync.field_zkteco_device__adms_operlog_stamp
+msgid ""
+"Watermark stamp reported by the ADMS terminal so only new user/template "
+"operations are pushed."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:878
+#, python-format
+msgid "%(count)s new punch log(s) fetched and terminal memory cleared on '%(name)s'."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:905
+#, python-format
+msgid "Clear Logs Queued"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:906
+#, python-format
+msgid ""
+"Command 'CLEAR LOG' queued for ADMS terminal '%s'. Records already imported "
+"in Odoo are preserved."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:926
+#, python-format
+msgid "Terminal Logs Cleared"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:927
+#, python-format
+msgid ""
+"Attendance logs have been cleared from terminal '%s'. Records already "
+"imported in Odoo are preserved."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: code:addons/hr_attendance_zkteco_sync/models/zkteco_device.py:935
+#, python-format
+msgid ""
+"Failed to clear attendance logs on '%(name)s':\n"
+"%(error)s"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid "Clear Terminal Logs"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco_sync.view_zkteco_device_form
+msgid ""
+"Are you sure you want to clear all attendance logs stored in this ZKTeco "
+"terminal memory? Records already imported in Odoo will NOT be deleted."
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__1
+msgid "Enroller / Restricted"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__3
+msgid "Supervisor"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__4
+msgid "Custom Role"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__7
+msgid "Restricted Manager"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__8
+msgid "Custom Supervisor"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__10
+msgid "Custom Administrator"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__12
+msgid "System Manager"
+msgstr ""
+
+#. module: hr_attendance_zkteco_sync
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco_sync.selection__zkteco_device_user__privilege__15
+msgid "Restricted Administrator"
+msgstr ""

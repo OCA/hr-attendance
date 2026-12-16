@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_employee_form_inherit_zkteco" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit.zkteco</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page
+                    string="ZKTeco Terminals"
+                    name="biometric_devices"
+                    groups="hr_attendance.group_hr_attendance_officer"
+                >
+                    <field name="biometric_device_line_ids">
+                        <list editable="bottom">
+                            <field name="device_id" />
+                            <field name="biometric_user_id" />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Action Menu Items on Employee Form & List -->
+    <record id="action_server_employee_scan_biometric" model="ir.actions.server">
+        <field name="name">ZKTeco: Enroll Fingerprint</field>
+        <field name="model_id" ref="hr.model_hr_employee" />
+        <field name="binding_model_id" ref="hr.model_hr_employee" />
+        <field name="binding_view_types">form,list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_scan_with_biometric()</field>
+        <field
+            name="groups_id"
+            eval="[(4, ref('hr_attendance.group_hr_attendance_officer'))]"
+        />
+    </record>
+
+    <record id="action_server_employee_update_biometric" model="ir.actions.server">
+        <field name="name">ZKTeco: Push Employee to Terminal</field>
+        <field name="model_id" ref="hr.model_hr_employee" />
+        <field name="binding_model_id" ref="hr.model_hr_employee" />
+        <field name="binding_view_types">form,list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_update_with_biometric()</field>
+        <field
+            name="groups_id"
+            eval="[(4, ref('hr_attendance.group_hr_attendance_officer'))]"
+        />
+    </record>
+
+    <record id="action_server_employee_remove_biometric" model="ir.actions.server">
+        <field name="name">ZKTeco: Delete from Terminal</field>
+        <field name="model_id" ref="hr.model_hr_employee" />
+        <field name="binding_model_id" ref="hr.model_hr_employee" />
+        <field name="binding_view_types">form,list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_remove_from_biometric()</field>
+        <field
+            name="groups_id"
+            eval="[(4, ref('hr_attendance.group_hr_attendance_officer'))]"
+        />
+    </record>
+</odoo>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_calculate_attendance_wizard_form" model="ir.ui.view">
+        <field name="name">zkteco.calculate.attendance.wizard.form</field>
+        <field name="model">zkteco.calculate.attendance.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Calculate Attendance">
+                <group>
+                    <group>
+                        <field name="date_from" />
+                        <field name="date_to" />
+                    </group>
+                    <group>
+                        <field name="company_id" groups="base.group_multi_company" />
+                        <field name="minimal_attendance" />
+                    </group>
+                </group>
+                <group>
+                    <field
+                        name="employee_ids"
+                        widget="many2many_tags"
+                        placeholder="All Employees"
+                    />
+                </group>
+                <footer>
+                    <button
+                        name="action_calculate"
+                        string="Calculate"
+                        type="object"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record
+        id="action_zkteco_calculate_attendance_wizard"
+        model="ir.actions.act_window"
+    >
+        <field name="name">Calculate Attendance</field>
+        <field name="res_model">zkteco.calculate.attendance.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
