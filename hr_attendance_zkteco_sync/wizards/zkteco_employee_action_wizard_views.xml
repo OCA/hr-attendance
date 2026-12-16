@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_employee_action_wizard_form" model="ir.ui.view">
+        <field name="name">zkteco.employee.action.wizard.form</field>
+        <field name="model">zkteco.employee.action.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Employee Biometric Action">
+                <group>
+                    <field name="action_type" readonly="1" />
+                    <field name="device_id" />
+                    <field
+                        name="biometric_user_id"
+                        invisible="action_type == 'remove'"
+                    />
+                    <field
+                        name="hand"
+                        invisible="action_type != 'scan'"
+                        required="action_type == 'scan'"
+                    />
+                    <field
+                        name="finger"
+                        invisible="action_type != 'scan'"
+                        required="action_type == 'scan'"
+                    />
+                </group>
+                <group>
+                    <field name="employee_ids" widget="many2many_tags" readonly="1" />
+                </group>
+                <footer>
+                    <button
+                        name="action_confirm"
+                        string="Scan"
+                        type="object"
+                        class="btn-primary"
+                        invisible="action_type != 'scan'"
+                    />
+                    <button
+                        name="action_confirm"
+                        string="Update"
+                        type="object"
+                        class="btn-primary"
+                        invisible="action_type != 'update'"
+                    />
+                    <button
+                        name="action_confirm"
+                        string="Remove"
+                        type="object"
+                        class="btn-danger"
+                        invisible="action_type != 'remove'"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

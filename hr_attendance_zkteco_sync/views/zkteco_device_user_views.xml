@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_device_user_list" model="ir.ui.view">
+        <field name="name">zkteco.device.user.list</field>
+        <field name="model">zkteco.device.user</field>
+        <field name="arch" type="xml">
+            <list string="Terminal Users">
+                <field name="biometric_user_id" />
+                <field name="name" />
+                <field name="employee_id" widget="many2one_avatar_employee" />
+                <field name="device_id" />
+                <field name="card_number" optional="show" />
+                <field name="privilege" optional="hide" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_device_user_form" model="ir.ui.view">
+        <field name="name">zkteco.device.user.form</field>
+        <field name="model">zkteco.device.user</field>
+        <field name="arch" type="xml">
+            <form string="Terminal User">
+                <header>
+                    <button
+                        name="action_enroll_fingerprint"
+                        string="Remote Fingerprint Enrollment"
+                        type="object"
+                        class="btn-primary"
+                        icon="fa-hand-paper-o"
+                    />
+                    <button
+                        name="action_enroll_face"
+                        string="Remote Face Enrollment"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-user-circle-o"
+                    />
+                    <button
+                        name="action_sync_other_device"
+                        string="Replicate to Another Terminal"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-clone"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button
+                            name="action_view_user_commands"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-terminal"
+                        >
+                            <field
+                                name="command_count"
+                                widget="statinfo"
+                                string="ADMS Commands"
+                            />
+                        </button>
+                    </div>
+                    <group>
+                        <group string="User Mapping">
+                            <field name="name" />
+                            <field name="biometric_user_id" />
+                            <field
+                                name="employee_id"
+                                widget="many2one_avatar_employee"
+                            />
+                            <field name="device_id" />
+                        </group>
+                        <group string="Terminal Credentials">
+                            <field name="card_number" />
+                            <field name="privilege" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Fingerprint Templates" name="finger_print">
+                            <field name="fingerprint_ids">
+                                <list editable="bottom">
+                                    <field name="fid" />
+                                    <field name="hand" />
+                                    <field name="finger" />
+                                    <field name="template_data" />
+                                    <field name="valid" />
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Facial Templates" name="face_template">
+                            <field name="face_template_ids">
+                                <list editable="bottom">
+                                    <field name="face_index" />
+                                    <field name="size" />
+                                    <field name="template_data" />
+                                    <field name="valid" />
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_zkteco_device_user_search" model="ir.ui.view">
+        <field name="name">zkteco.device.user.search</field>
+        <field name="model">zkteco.device.user</field>
+        <field name="arch" type="xml">
+            <search string="Terminal Users">
+                <field name="name" />
+                <field name="employee_id" />
+                <field name="biometric_user_id" />
+                <field name="device_id" />
+                <filter
+                    string="Linked to Employee"
+                    name="mapped"
+                    domain="[('employee_id', '!=', False)]"
+                />
+                <filter
+                    string="Unlinked"
+                    name="unmapped"
+                    domain="[('employee_id', '=', False)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        string="Terminal"
+                        name="group_by_device"
+                        context="{'group_by': 'device_id'}"
+                    />
+                    <filter
+                        string="Employee"
+                        name="group_by_employee"
+                        context="{'group_by': 'employee_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_zkteco_device_user" model="ir.actions.act_window">
+        <field name="name">Terminal Users</field>
+        <field name="res_model">zkteco.device.user</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

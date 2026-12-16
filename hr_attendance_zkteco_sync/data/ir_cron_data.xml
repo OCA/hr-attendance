@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo noupdate="1">
+    <record id="ir_cron_zkteco_sync_attendances" model="ir.cron">
+        <field
+            name="name"
+        >Biometric Attendance: Download &amp; Calculate Attendances</field>
+        <field name="model_id" ref="model_zkteco_device" />
+        <field name="state">code</field>
+        <field name="code">model._cron_sync_biometric_attendances()</field>
+        <field name="interval_number">15</field>
+        <field name="interval_type">minutes</field>
+        <field name="active" eval="True" />
+    </record>
+</odoo>

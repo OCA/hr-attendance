@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_device_list" model="ir.ui.view">
+        <field name="name">zkteco.device.list</field>
+        <field name="model">zkteco.device</field>
+        <field name="arch" type="xml">
+            <list
+                string="ZKTeco Terminals"
+                decoration-success="state == 'connected'"
+                decoration-muted="state == 'not_connected'"
+            >
+                <field name="name" />
+                <field name="is_adms" widget="boolean_toggle" />
+                <field name="serial_number" optional="show" />
+                <field name="ip_address" optional="show" />
+                <field name="port" optional="show" />
+                <field name="usage_type" />
+                <field name="tz" />
+                <field name="last_connection" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-success="state == 'connected'"
+                    decoration-warning="state == 'not_connected'"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_device_form" model="ir.ui.view">
+        <field name="name">zkteco.device.form</field>
+        <field name="model">zkteco.device</field>
+        <field name="arch" type="xml">
+            <form string="ZKTeco Terminal">
+                <header>
+                    <button
+                        name="action_test_connection"
+                        string="Verify Connection"
+                        type="object"
+                        class="btn-primary"
+                        icon="fa-plug"
+                    />
+                    <button
+                        name="action_download_attendance"
+                        string="Fetch Punch Logs"
+                        type="object"
+                        class="btn-primary"
+                        icon="fa-cloud-download"
+                    />
+                    <button
+                        name="action_download_device_users"
+                        string="Pull Terminal Users"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-users"
+                    />
+                    <button
+                        name="action_sync_employees"
+                        string="Push Odoo Employees"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-upload"
+                        invisible="is_adms"
+                    />
+                    <button
+                        name="action_export_employees"
+                        string="Queue Employees (ADMS)"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-paper-plane"
+                        invisible="not is_adms"
+                    />
+                    <button
+                        name="action_restart_device"
+                        string="Reboot Terminal"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-power-off"
+                        confirm="Are you sure you want to remotely reboot this ZKTeco terminal?"
+                    />
+                    <button
+                        name="action_clear_attendance_logs"
+                        string="Clear Terminal Logs"
+                        type="object"
+                        class="btn-secondary"
+                        icon="fa-eraser"
+                        groups="hr_attendance.group_hr_attendance_manager"
+                        confirm="Are you sure you want to clear all attendance logs stored in this ZKTeco terminal memory? Records already imported in Odoo will NOT be deleted."
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="not_connected,connected"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button
+                            name="action_view_users"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-id-badge"
+                        >
+                            <field
+                                name="device_user_count"
+                                widget="statinfo"
+                                string="Enrolled Users"
+                            />
+                        </button>
+                        <button
+                            name="action_view_fingerprints"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-hand-paper-o"
+                        >
+                            <field
+                                name="fingerprint_count"
+                                widget="statinfo"
+                                string="Fingerprints"
+                            />
+                        </button>
+                        <button
+                            name="action_view_face_templates"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-user-circle-o"
+                        >
+                            <field
+                                name="face_template_count"
+                                widget="statinfo"
+                                string="Face Templates"
+                            />
+                        </button>
+                        <button
+                            name="action_view_logs"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-clock-o"
+                        >
+                            <field
+                                name="log_count"
+                                widget="statinfo"
+                                string="Punch Logs"
+                            />
+                        </button>
+                        <button
+                            name="action_view_commands"
+                            type="object"
+                            class="oe_stat_button"
+                            icon="fa-terminal"
+                            invisible="not is_adms"
+                        >
+                            <field
+                                name="command_count"
+                                widget="statinfo"
+                                string="ADMS Queue"
+                            />
+                        </button>
+                    </div>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="text-bg-danger"
+                        invisible="active"
+                    />
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1>
+                            <field
+                                name="name"
+                                placeholder="e.g. Main Entrance Terminal"
+                            />
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Connection &amp; Hardware">
+                            <field name="active" invisible="1" />
+                            <field name="is_adms" widget="boolean_toggle" />
+                            <field
+                                name="ip_address"
+                                invisible="is_adms"
+                                required="not is_adms"
+                            />
+                            <field
+                                name="port"
+                                invisible="is_adms"
+                                required="not is_adms"
+                            />
+                            <field name="serial_number" required="is_adms" />
+                            <field name="is_password_set" invisible="is_adms" />
+                            <field
+                                name="device_password"
+                                password="True"
+                                invisible="is_adms or not is_password_set"
+                            />
+                            <field name="tz" />
+                        </group>
+                        <group string="Attendance Rules &amp; Synchronization">
+                            <field name="usage_type" />
+                            <field
+                                name="is_status_code_based"
+                                invisible="usage_type != 'both'"
+                            />
+                            <field name="clear_logs_after_sync" invisible="is_adms" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                            <field name="last_connection" />
+                            <field name="start_time" />
+                            <field name="end_time" />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Recent Punch Logs" name="attendance_data_logs">
+                            <field name="log_ids" readonly="1">
+                                <list limit="50">
+                                    <field name="employee_id" />
+                                    <field name="biometric_user_id" />
+                                    <field name="punching_time" />
+                                    <field
+                                        name="punch_type"
+                                        widget="badge"
+                                        decoration-success="punch_type == 'in'"
+                                        decoration-info="punch_type == 'out'"
+                                    />
+                                    <field name="status_code" optional="hide" />
+                                    <field name="processed" />
+                                </list>
+                            </field>
+                        </page>
+                        <page
+                            string="Punch Code Mapping"
+                            name="status_codes"
+                            invisible="not is_status_code_based and not is_adms"
+                        >
+                            <field name="status_code_ids">
+                                <list editable="bottom">
+                                    <field name="status_code" />
+                                    <field name="status_type" />
+                                    <field name="description" />
+                                </list>
+                            </field>
+                        </page>
+                        <page
+                            string="ADMS Push Parameters"
+                            name="adms_settings"
+                            invisible="not is_adms"
+                        >
+                            <group>
+                                <group>
+                                    <field name="adms_realtime" />
+                                    <field name="adms_delay" />
+                                    <field name="adms_error_delay" />
+                                </group>
+                                <group>
+                                    <field name="adms_trans_interval" />
+                                    <field name="adms_trans_times" />
+                                    <field name="adms_attlog_stamp" />
+                                    <field name="adms_operlog_stamp" />
+                                </group>
+                            </group>
+                        </page>
+                        <page
+                            string="ADMS Command Queue"
+                            name="device_commands"
+                            invisible="not is_adms"
+                        >
+                            <field name="command_ids">
+                                <list
+                                    editable="bottom"
+                                    decoration-info="state in ('pending', 'sent')"
+                                    decoration-success="state == 'success'"
+                                    decoration-danger="state == 'failed'"
+                                >
+                                    <field name="name" />
+                                    <field name="pin" />
+                                    <field name="command_payload" optional="hide" />
+                                    <field
+                                        name="state"
+                                        widget="badge"
+                                        decoration-info="state in ('pending', 'sent')"
+                                        decoration-success="state == 'success'"
+                                        decoration-danger="state == 'failed'"
+                                    />
+                                    <field name="return_code" optional="hide" />
+                                    <field name="executed_date" optional="show" />
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+
+    <record id="action_zkteco_device_config" model="ir.actions.act_window">
+        <field name="name">ZKTeco Terminals</field>
+        <field name="res_model">zkteco.device</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Register a ZKTeco or eSSL Biometric Terminal
+            </p>
+            <p>
+                Connect via direct TCP/IP socket or configure the Cloud ADMS push protocol.
+            </p>
+        </field>
+    </record>
+</odoo>

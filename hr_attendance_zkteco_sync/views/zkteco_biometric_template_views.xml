@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="view_zkteco_fingerprint_template_list" model="ir.ui.view">
+        <field name="name">zkteco.fingerprint.template.list</field>
+        <field name="model">zkteco.fingerprint.template</field>
+        <field name="arch" type="xml">
+            <list string="Finger Prints">
+                <field name="device_user_id" />
+                <field name="employee_id" />
+                <field name="biometric_user_id" />
+                <field name="fid" />
+                <field name="hand" />
+                <field name="finger" />
+                <field name="device_id" />
+                <field name="valid" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_fingerprint_template_form" model="ir.ui.view">
+        <field name="name">zkteco.fingerprint.template.form</field>
+        <field name="model">zkteco.fingerprint.template</field>
+        <field name="arch" type="xml">
+            <form string="Fingerprint Template">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="device_user_id" />
+                            <field name="employee_id" />
+                            <field name="biometric_user_id" />
+                            <field name="device_id" />
+                        </group>
+                        <group>
+                            <field name="fid" />
+                            <field name="hand" />
+                            <field name="finger" />
+                            <field name="valid" />
+                        </group>
+                    </group>
+                    <group>
+                        <field name="template_data" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_zkteco_face_template_list" model="ir.ui.view">
+        <field name="name">zkteco.face.template.list</field>
+        <field name="model">zkteco.face.template</field>
+        <field name="arch" type="xml">
+            <list string="Face Templates">
+                <field name="device_user_id" />
+                <field name="employee_id" />
+                <field name="biometric_user_id" />
+                <field name="face_index" />
+                <field name="size" />
+                <field name="device_id" />
+                <field name="valid" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_zkteco_face_template_form" model="ir.ui.view">
+        <field name="name">zkteco.face.template.form</field>
+        <field name="model">zkteco.face.template</field>
+        <field name="arch" type="xml">
+            <form string="Face Template">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="device_user_id" />
+                            <field name="employee_id" />
+                            <field name="biometric_user_id" />
+                            <field name="device_id" />
+                        </group>
+                        <group>
+                            <field name="face_index" />
+                            <field name="size" />
+                            <field name="valid" />
+                        </group>
+                    </group>
+                    <group>
+                        <field name="template_data" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

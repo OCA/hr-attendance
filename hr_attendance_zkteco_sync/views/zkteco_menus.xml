@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <!-- Biometric Synchronization Root Menu under Attendances -->
+    <menuitem
+        id="menu_zkteco_sync_root"
+        name="Biometric Sync"
+        parent="hr_attendance.menu_hr_attendance_root"
+        sequence="12"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_attendance_dashboard"
+        name="Daily Presence Board"
+        parent="menu_zkteco_sync_root"
+        action="action_zkteco_attendance_dashboard_server"
+        sequence="10"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_attendance_log_list"
+        name="Raw Punch Logs"
+        parent="menu_zkteco_sync_root"
+        action="action_zkteco_attendance_log"
+        sequence="20"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_calculate_attendance"
+        name="Process Pending Logs"
+        parent="menu_zkteco_sync_root"
+        action="action_zkteco_calculate_attendance_wizard"
+        sequence="30"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_device_users"
+        name="Terminal Users"
+        parent="menu_zkteco_sync_root"
+        action="action_zkteco_device_user"
+        sequence="40"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_device_config"
+        name="ZKTeco Terminals"
+        parent="menu_zkteco_sync_root"
+        action="action_zkteco_device_config"
+        sequence="50"
+        groups="hr_attendance.group_hr_attendance_manager"
+    />
+
+    <!-- Biometric Reports Menu -->
+    <menuitem
+        id="menu_zkteco_reports_root"
+        name="Biometric Reports"
+        parent="hr_attendance.menu_hr_attendance_root"
+        sequence="18"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_attendance_report"
+        name="Attendance &amp; Punch Export"
+        parent="menu_zkteco_reports_root"
+        action="action_zkteco_attendance_report_wizard"
+        sequence="10"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_daily_summary_report"
+        name="Daily Consolidated Summary"
+        parent="menu_zkteco_reports_root"
+        action="action_zkteco_daily_summary_report_wizard"
+        sequence="20"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_daily_attendance_report"
+        name="Daily Presence Analysis"
+        parent="menu_zkteco_reports_root"
+        action="action_zkteco_daily_attendance_report_wizard"
+        sequence="30"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+
+    <menuitem
+        id="menu_zkteco_absence_report"
+        name="Employee Absence Analysis"
+        parent="menu_zkteco_reports_root"
+        action="action_zkteco_absence_report_wizard"
+        sequence="40"
+        groups="hr_attendance.group_hr_attendance_officer"
+    />
+</odoo>

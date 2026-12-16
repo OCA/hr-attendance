@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Acysos S.L. <info@acysos.com>
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo noupdate="1">
+    <record id="rule_zkteco_device_multi_company" model="ir.rule">
+        <field name="name">Biometric Device Multi-Company Rule</field>
+        <field name="model_id" ref="model_zkteco_device" />
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+
+    <record id="rule_zkteco_attendance_log_multi_company" model="ir.rule">
+        <field name="name">Biometric Attendance Log Multi-Company Rule</field>
+        <field name="model_id" ref="model_zkteco_attendance_log" />
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+
+    <record id="rule_zkteco_device_user_multi_company" model="ir.rule">
+        <field name="name">Biometric Device User Multi-Company Rule</field>
+        <field name="model_id" ref="model_zkteco_device_user" />
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+</odoo>
