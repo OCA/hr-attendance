@@ -13,7 +13,7 @@ class HrAttendanceGeocodeCache(models.Model):
     _order = "write_date desc"
 
     latitude_normalize = fields.Float(string="Latitude", required=True, index=True)
-    longtide_normalize = fields.Float(string="Longitude", required=True, index=True)
+    longitude_normalize = fields.Float(string="Longitude", required=True, index=True)
     address = fields.Char(required=True)
     provider = fields.Char(required=True, index=True)
     map_url = fields.Char(

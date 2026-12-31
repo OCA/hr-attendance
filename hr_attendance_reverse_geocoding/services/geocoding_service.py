@@ -26,7 +26,7 @@ class GeocodingService:
         self.env = env
         self.dp = self._get_rounding_precision()
         self.latitude_normalize = None
-        self.longtide_normalize = None
+        self.longitude_normalize = None
 
     def get_address(self, latitude, longitude):
         """
@@ -44,12 +44,14 @@ class GeocodingService:
         :raises: Exception if provider fails and no cache available
         """
         self.latitude_normalize = tools.float_round(latitude, precision_digits=self.dp)
-        self.longtide_normalize = tools.float_round(longitude, precision_digits=self.dp)
+        self.longitude_normalize = tools.float_round(
+            longitude, precision_digits=self.dp
+        )
 
         provider_key = self._get_provider_key()
 
         cached = self._lookup_cache(
-            self.latitude_normalize, self.longtide_normalize, provider_key
+            self.latitude_normalize, self.longitude_normalize, provider_key
         )
         if cached:
             return {
@@ -60,10 +62,10 @@ class GeocodingService:
 
         provider = self._build_provider(provider_key)
         result = provider.reverse_geocode(
-            self.latitude_normalize, self.longtide_normalize
+            self.latitude_normalize, self.longitude_normalize
         )
 
-        self._save_cache(self.latitude_normalize, self.longtide_normalize, result)
+        self._save_cache(self.latitude_normalize, self.longitude_normalize, result)
 
         result["from_cache"] = False
         return result
@@ -120,7 +122,7 @@ class GeocodingService:
         endpoint = self._get_endpoint() or None
         return Provider(api_key=api_key, endpoint=endpoint)
 
-    def _lookup_cache(self, latitude_normalize, longtide_normalize, provider_key):
+    def _lookup_cache(self, latitude_normalize, longitude_normalize, provider_key):
         """Search in cache by normalized coordinates and provider."""
         return (
             self.env["hr.attendance.geocode.cache"]
@@ -128,20 +130,20 @@ class GeocodingService:
             .search(
                 [
                     ("latitude_normalize", "=", latitude_normalize),
-                    ("longtide_normalize", "=", longtide_normalize),
+                    ("longitude_normalize", "=", longitude_normalize),
                     ("provider", "=", provider_key),
                 ],
                 limit=1,
             )
         )
 
-    def _save_cache(self, latitude_normalize, longtide_normalize, result):
+    def _save_cache(self, latitude_normalize, longitude_normalize, result):
         """Persist result in cache or update if already exists."""
         Cache = self.env["hr.attendance.geocode.cache"].sudo()
         existing = Cache.search(
             [
                 ("latitude_normalize", "=", latitude_normalize),
-                ("longtide_normalize", "=", longtide_normalize),
+                ("longitude_normalize", "=", longitude_normalize),
                 ("provider", "=", result["provider"]),
             ],
             limit=1,
@@ -156,7 +158,7 @@ class GeocodingService:
             Cache.create(
                 {
                     "latitude_normalize": latitude_normalize,
-                    "longtide_normalize": longtide_normalize,
+                    "longitude_normalize": longitude_normalize,
                     "provider": result["provider"],
                     **vals,
                 }

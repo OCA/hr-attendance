@@ -2,7 +2,7 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 import logging
 
-from odoo import _, fields, models
+from odoo import _, api, fields, models
 
 from ..services.geocoding_service import GeocodingService
 
@@ -69,6 +69,14 @@ class HrAttendance(models.Model):
         readonly=True,
         copy=False,
     )
+
+    @api.model_create_multi
+    def create(self, vals_list):
+        records = super().create(vals_list)
+        for record, vals in zip(records, vals_list):
+            if position_fields & vals.keys():
+                record._enqueue_reverse_geocoding(vals)
+        return records
 
     def write(self, vals):
         result = super().write(vals)

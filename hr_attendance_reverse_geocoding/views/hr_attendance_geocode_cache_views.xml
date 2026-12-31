@@ -7,7 +7,7 @@
         <field name="arch" type="xml">
             <tree>
                 <field name="latitude_normalize" />
-                <field name="longtide_normalize" />
+                <field name="longitude_normalize" />
                 <field name="address" />
                 <field name="provider" />
                 <field name="map_url" widget="url" />
@@ -24,7 +24,7 @@
                     <group>
                         <group string="Coordinates">
                             <field name="latitude_normalize" />
-                            <field name="longtide_normalize" />
+                            <field name="longitude_normalize" />
                         </group>
                         <group string="Response">
                             <field name="address" />

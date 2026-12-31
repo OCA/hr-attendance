@@ -196,7 +196,7 @@ msgid "Latitude"
 msgstr "Latitud"
 
 #. module: hr_attendance_reverse_geocoding
-#: model:ir.model.fields,field_description:hr_attendance_reverse_geocoding.field_hr_attendance_geocode_cache__longtide_normalize
+#: model:ir.model.fields,field_description:hr_attendance_reverse_geocoding.field_hr_attendance_geocode_cache__longitude_normalize
 msgid "Longitude"
 msgstr "Longitud"
 

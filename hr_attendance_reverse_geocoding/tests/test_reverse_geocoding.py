@@ -6,6 +6,13 @@ from unittest.mock import patch
 from odoo import tools
 from odoo.tests.common import TransactionCase
 
+from odoo.addons.hr_attendance_reverse_geocoding.services.geocoding_service import (
+    GeocodingService,
+)
+from odoo.addons.hr_attendance_reverse_geocoding.services.providers.mapbox_provider import (
+    MapboxGeocodingProvider,
+)
+
 
 class TestHrAttendanceReverseGeocoding(TransactionCase):
     def setUp(self):
@@ -88,10 +95,12 @@ class TestHrAttendanceReverseGeocoding(TransactionCase):
 
     def test_reverse_geocoding_for_check_in_with_cache(self):
         latitude_normalize = tools.float_round(self.latitude, precision_digits=self.dp)
-        longtide_normalize = tools.float_round(self.longitude, precision_digits=self.dp)
+        longitude_normalize = tools.float_round(
+            self.longitude, precision_digits=self.dp
+        )
         values = {
             "latitude_normalize": latitude_normalize,
-            "longtide_normalize": longtide_normalize,
+            "longitude_normalize": longitude_normalize,
             "address": self.address,
             "provider": self.PROVIDER_NAME,
             "map_url": self.map_url,
@@ -113,10 +122,12 @@ class TestHrAttendanceReverseGeocoding(TransactionCase):
 
     def test_reverse_geocoding_for_check_out_with_cache(self):
         latitude_normalize = tools.float_round(self.latitude, precision_digits=self.dp)
-        longtide_normalize = tools.float_round(self.longitude, precision_digits=self.dp)
+        longitude_normalize = tools.float_round(
+            self.longitude, precision_digits=self.dp
+        )
         values = {
             "latitude_normalize": latitude_normalize,
-            "longtide_normalize": longtide_normalize,
+            "longitude_normalize": longitude_normalize,
             "address": self.address,
             "provider": self.PROVIDER_NAME,
             "map_url": self.map_url,
@@ -136,3 +147,56 @@ class TestHrAttendanceReverseGeocoding(TransactionCase):
         self.assertEqual(self.attendance.check_out_geocode_status, "done")
         self.assertEqual(self.attendance.check_out_geocode_provider, self.PROVIDER_NAME)
         self.assertEqual(self.attendance.check_out_map_url, self.map_url)
+
+    def test_reverse_geocoding_enqueued_on_create(self):
+        # attendances are created at check-in, not written, so create must enqueue too
+        job_domain = [
+            ("model_name", "=", "hr.attendance"),
+            ("method_name", "=", "_resolve_geocoding"),
+        ]
+        jobs = self.env["queue.job"]
+        jobs_before = jobs.search_count(job_domain)
+        # a fresh employee: setUp's attendance is still open
+        employee = self.hr_employee.create({"name": "Employee Check-in"})
+        attendance = self.hr_attendance.create(
+            {
+                "employee_id": employee.id,
+                "check_in": datetime(2026, 2, 2, 9, 0, 0),
+                "check_in_latitude": self.latitude,
+                "check_in_longitude": self.longitude,
+            }
+        )
+        self.assertEqual(attendance.check_in_geocode_status, "pending")
+        self.assertEqual(jobs.search_count(job_domain), jobs_before + 1)
+
+    def test_get_address_cache_miss_saves_and_updates(self):
+        service = GeocodingService(self.env)
+        with patch.object(MapboxGeocodingProvider, "reverse_geocode") as reverse:
+            reverse.return_value = {
+                "address": self.address,
+                "provider": self.PROVIDER_NAME,
+            }
+            service.get_address(self.latitude, self.longitude)
+        rounded = tools.float_round(self.latitude, 4)
+        cache = self.geocode_cache.search([("latitude_normalize", "=", rounded)])
+        self.assertEqual(cache.address, self.address)
+        service._save_cache(
+            rounded,
+            service.longitude_normalize,
+            {"address": "Updated", "provider": self.PROVIDER_NAME},
+        )
+        self.assertEqual(cache.address, "Updated")
+
+    @patch.object(GeocodingService, "get_address", side_effect=Exception("boom"))
+    def test_resolve_geocoding_error_sets_error_status(self, mock_get_address):
+        vals = {
+            "check_in_latitude": self.latitude,
+            "check_in_longitude": self.longitude,
+        }
+        self.attendance._resolve_geocoding("check_in", vals)
+        self.assertEqual(self.attendance.check_in_geocode_status, "error")
+        self.assertIn("boom", self.attendance.check_in_geocode_error)
+
+    def test_build_provider_unknown_key_raises(self):
+        with self.assertRaises(ValueError):
+            GeocodingService(self.env)._build_provider("unknown")
