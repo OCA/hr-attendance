@@ -13,7 +13,7 @@
         >hr_attendance_report_pdf.report_attendance_template</field>
         <field
             name="print_report_name"
-        >'Attendance - ' + object.employee_id.name + ' - ' + str(object.date_from) + ' to ' + str(object.date_to)</field>
+        >'Attendance - ' + (object.employee_ids[:1].name or object.department_ids[:1].name or 'Report') + ' - ' + str(object.date_from) + ' to ' + str(object.date_to)</field>
         <field
             name="binding_model_id"
             ref="hr_attendance_report_pdf.model_hr_attendance_report_wizard"
@@ -21,13 +21,14 @@
     </record>
 
     <template id="report_attendance_header">
-        <div class="o_attendance_header" style="margin-bottom: 16px;">
+        <div class="o_attendance_header mb-3">
             <table
-                style="width:100%; border-bottom: 2px solid #1a4f8a; padding-bottom: 8px;"
+                class="w-100"
+                style="border-bottom: 2px solid #1a4f8a; padding-bottom: 8px;"
             >
                 <tr>
-                    <td style="width:100%;">
-                        <h2 style="color:#1a4f8a; margin:0;">
+                    <td class="w-100">
+                        <h2 class="m-0" style="color:#1a4f8a;">
                             <t t-if="report_type == 'individual'">
                                 Attendance Report — <t t-out="employee.name" />
                             </t>
@@ -35,7 +36,7 @@
                                 Attendance Report by Department
                             </t>
                         </h2>
-                        <p style="margin:4px 0 0 0; font-size:11px; color:#555;">
+                        <p class="mt-1 mb-0" style="font-size:11px; color:#555;">
                             Department: <strong><t
                                     t-out="department.name or '—'"
                                 /></strong>
@@ -45,7 +46,7 @@
                     </td>
                 </tr>
             </table>
-            <table style="width:100%; margin-top:8px;">
+            <table class="w-100 mt-2">
                 <tr>
                     <td style="font-size:11px; color:#555;">
                         Period:
@@ -57,7 +58,7 @@
                             <t t-out="date_to" t-options='{"widget": "date"}' />
                         </strong>
                     </td>
-                    <td style="font-size:11px; color:#555; text-align:right;">
+                    <td class="text-end" style="font-size:11px; color:#555;">
                         Created on:
                         <strong>
                             <t
@@ -71,13 +72,14 @@
     </template>
 
     <template id="report_attendance_totals">
-        <div style="margin-top:16px; border-top:1px solid #ccc; padding-top:10px;">
-            <table style="width:100%;">
+        <div class="mt-3" style="border-top:1px solid #ccc; padding-top:10px;">
+            <table class="w-100">
                 <tr t-if="datas['report_type'] == 'individual'">
                     <td style="font-size:11px;">
                         <strong>Total worked hours:</strong>
                         <span
-                            style="color:#1a4f8a; font-size:13px; font-weight:bold; margin-left:6px;"
+                            class="fw-bold"
+                            style="color:#1a4f8a; font-size:13px; margin-left:6px;"
                         >
                             <t t-if="datas['time_format']=='hhmm'">
                                 <t
@@ -90,13 +92,13 @@
                             </t>
                         </span>
                     </td>
-                    <td style="font-size:11px; text-align:center;">
+                    <td class="text-center" style="font-size:11px;">
                         <strong>Worked Days:</strong>
                         <span style="margin-left:6px;"><t
                                 t-out="totals[employee]['total_days']"
                             /></span>
                     </td>
-                    <td style="font-size:11px; text-align:right;">
+                    <td class="text-end" style="font-size:11px;">
                         <strong>Nº Attendances:</strong>
                         <span style="margin-left:6px;"><t
                                 t-out="totals[employee]['total_attendances']"
@@ -107,7 +109,8 @@
                     <td style="font-size:11px;">
                         <strong>Total workcenter hours:</strong>
                         <span
-                            style="color:#1a4f8a; font-size:13px; font-weight:bold; margin-left:6px;"
+                            class="fw-bold"
+                            style="color:#1a4f8a; font-size:13px; margin-left:6px;"
                         >
                             <t t-if="datas['time_format']=='hhmm'">
                                 <t
@@ -122,13 +125,13 @@
                             </t>
                         </span>
                     </td>
-                    <td style="font-size:11px; text-align:center;">
+                    <td class="text-center" style="font-size:11px;">
                         <strong>Employees:</strong>
                         <span style="margin-left:6px;"><t
                                 t-out="totals[department]['total_employees']"
                             /></span>
                     </td>
-                    <td style="font-size:11px; text-align:right;">
+                    <td class="text-end" style="font-size:11px;">
                         <strong>Nº Attendances:</strong>
                         <span style="margin-left:6px;"><t
                                 t-out="totals[department]['total_attendances']"
@@ -141,8 +144,9 @@
 
     <template id="report_attendance_footer">
         <div
-            style="margin-top:24px; border-top:1px solid #eee; padding-top:6px;
-                    font-size:9px; color:#aaa; text-align:center;"
+            class="mt-4 text-center"
+            style="border-top:1px solid #eee; padding-top:6px;
+                    font-size:9px; color:#aaa;"
         >
             Documento generado automáticamente por el sistema.
             No requiere firma para su validez interna.
@@ -173,7 +177,7 @@
                             <t t-set="employee" t-value="employee" />
                             <t t-set="department" t-value="employee.department_id" />
                         </t>
-                        <table class="table table-sm" style="width:100%;">
+                        <table class="table table-sm w-100">
                             <thead>
                                 <tr>
                                     <th>Date</th>
@@ -246,7 +250,7 @@
                             <t t-set="department" t-value="department" />
                         </t>
 
-                        <table class="table table-sm" style="width:100%;">
+                        <table class="table table-sm w-100">
                                 <thead>
                                     <tr>
                                         <th>

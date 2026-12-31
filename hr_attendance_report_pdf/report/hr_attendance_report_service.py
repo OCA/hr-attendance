@@ -9,6 +9,7 @@ class HrAttendanceReportService(models.AbstractModel):
     _name = "hr.attendance.report.service"
     _description = "HR Attendance Report Service"
 
+    @api.model
     def _prepare_report_values(self, data):
         data = self._normalize_data(data)
 
@@ -39,6 +40,7 @@ class HrAttendanceReportService(models.AbstractModel):
         )
         return data
 
+    @api.model
     def _get_totals(self, data, lines, docs=None):
         if data["report_type"] == "individual":
             if data["detailed"]:
@@ -85,6 +87,7 @@ class HrAttendanceReportService(models.AbstractModel):
                 }
             return totals
 
+    @api.model
     def _split_cross_midnight(self, attendance):
         check_in = fields.Datetime.context_timestamp(
             self.with_context(tz=self.env.user.tz), attendance.check_in
@@ -107,6 +110,7 @@ class HrAttendanceReportService(models.AbstractModel):
             },
         }
 
+    @api.model
     def _get_attendance_by_departments(self, data):
         hr_attendance = self.env["hr.attendance"]
         hr_department = self.env["hr.department"]
@@ -153,6 +157,7 @@ class HrAttendanceReportService(models.AbstractModel):
 
         return hr_attendance, attendances_by_departments
 
+    @api.model
     def _fetch_attendance_records(self, data):
         query = """
             SELECT att.id
@@ -184,6 +189,7 @@ class HrAttendanceReportService(models.AbstractModel):
 
         return attendance_ids
 
+    @api.model
     def _process_detailed_attendances(self, attendance_ids):
         attendances_by_employee = {}
         for attendance in attendance_ids:
@@ -198,6 +204,7 @@ class HrAttendanceReportService(models.AbstractModel):
             )
         return attendances_by_employee
 
+    @api.model
     def _process_summary_attendances(self, attendance_ids, data):
         date_from = datetime.strptime(data["date_from"], "%Y-%m-%d").date()
         date_to = datetime.strptime(data["date_to"], "%Y-%m-%d").date()
@@ -276,6 +283,7 @@ class HrAttendanceReportService(models.AbstractModel):
 
         return attendances_by_employee
 
+    @api.model
     def _get_attendance_by_employees(self, data):
         attendance_ids = self._fetch_attendance_records(data)
         if data.get("detailed"):

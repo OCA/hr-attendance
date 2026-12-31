@@ -4,6 +4,7 @@ from unittest.mock import Mock, patch
 from odoo import _, fields
 from odoo.exceptions import ValidationError
 from odoo.tests.common import TransactionCase
+from odoo.tools.safe_eval import safe_eval
 
 
 class TestHrAttendanceReport(TransactionCase):
@@ -367,3 +368,16 @@ class TestHrAttendanceReport(TransactionCase):
         self.assertIn("lines", result)
         self.assertIn("totals", result)
         self.assertEqual(result["datas"]["report_type"], "individual")
+
+    def test_print_report_name_for_both_report_types(self):
+        action = self.env.ref("hr_attendance_report_pdf.action_report_attendance")
+        wizard = self._new_wizard()
+        department = self._new_wizard(
+            report_type="department",
+            employee_ids=[],
+            department_ids=[(6, 0, [self.department_a.id])],
+        )
+        individual_name = safe_eval(action.print_report_name, {"object": wizard})
+        department_name = safe_eval(action.print_report_name, {"object": department})
+        self.assertIn(self.employee_a.name, individual_name)
+        self.assertIn(self.department_a.name, department_name)
